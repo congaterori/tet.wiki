@@ -7,4 +7,4 @@
 
 ## here is the video how to use tet
 
-[![tet](https://shorturl.at/mLWX6)](https://www.facebook.com/johnny20061234/videos/752484858612782)
+[![tet](https://bit.ly/31AJI61)](https://www.facebook.com/johnny20061234/videos/752484858612782)
